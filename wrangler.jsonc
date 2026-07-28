@@ -16,6 +16,12 @@
 			"bucket_name": "emdash-sandbox","preview_bucket_name": "emdash-sandbox",
 		},
 	],
+	"kv_namespaces": [
+		{
+			"binding": "SESSION",
+			"id": "ce82418ef6f343b2b7842f45eef2f710"
+		}
+	],
 	// // Worker Loader for plugin sandboxing
 	// // Disabled since only available on Paid Plan
 	// "worker_loaders": [
